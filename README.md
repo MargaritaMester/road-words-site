@@ -6,7 +6,7 @@ Road Words is a student prototype for the course Digital Expertise I. It is not 
 2. Pick **English** as the interface language.
 3. On the consent screen, read what is stored and where, then accept.
 4. Onboarding: pick any answers. For example, licence from **Russia**, test country **Serbia**, level **A1**.
-5. **Pre-test.** Answer the questions in any way. The test gives no help and no explanations; this is intended. At the end you see your score by topic.
+5. **Pre-test.** 10 questions, no help (intended). Try "I don't know" on one question, or skip the whole test with "I know nothing yet". At the end you see your score by topic and can open "See my answers".
 6. **Practice.** Choose a topic ("Signs" or "Speed"). Answer one question **wrongly on purpose**. After a wrong answer you should see:
    - the verdict and a short explanation;
    - a translation of the question and options, with the correct one marked;
