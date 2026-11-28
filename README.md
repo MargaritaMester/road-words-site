@@ -2,7 +2,7 @@
 
 Road Words is a student prototype for the course Digital Expertise I. It is not an official test. The app has no server and no login, and it stores nothing outside your browser. Delete everything at any time in ⚙ → "Delete my data".
 
-1. Open the link on a phone, or on a laptop with a narrow window.
+1. Open the link on a phone or a laptop.
 2. Pick **English** as the interface language.
 3. On the consent screen, read what is stored and where, then accept.
 4. Onboarding: pick any answers. For example, licence from **Russia**, test country **Serbia**, level **A1**.
